@@ -1,0 +1,7 @@
+streamlit
+google-generativeai
+groq
+requests
+html2image
+Pillow
+duckduckgo_search
